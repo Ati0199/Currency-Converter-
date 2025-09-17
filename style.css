@@ -1,0 +1,122 @@
+
+
+ul{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+.wrapper{
+    max-width: 600px;
+    padding: 50px 20px;
+    border: 1px solid rgb(238, 226, 226);
+    height: auto;
+}
+
+
+.many__block{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.country__flag__block{
+    ul{
+        li{
+            list-style-type: none;
+            margin-top: 30px;
+            font-size: 24px;
+        }
+    }
+}
+
+
+.buy-sell_block{
+   
+    display: flex;
+    gap: 100px;
+    font-size: 24px;
+    ul{
+        li{
+            list-style-type: none;
+            margin-top: 30px;
+            &:first-child{
+                margin: 0;
+                opacity: .5;
+                font-size: 16px;
+            }
+
+        }
+    }
+}
+
+.currencyExchange__select{
+    position: relative;
+}
+
+
+.currencyExchange__selected-item{
+  cursor:pointer;
+  max-width: 200px;
+  border:1px solid #f1f1f1;
+  padding: 12px 24px;
+  
+
+ &:focus{
+      border-color: aquamarine;
+
+ }  
+   
+}
+
+.select__items-open{
+    display: block;
+}
+
+.select__items-close{
+    display: none;
+}
+
+.active__item{
+    background-color:rgb(187, 236, 236);
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.currencyExchange__select_items{
+    
+    z-index: 10;
+    position: absolute;
+    padding: 10px;
+    border:1px solid #f1f1f1;
+    width: 100%;
+    background-color:#fff;
+
+    .currencyExchange__select__item{
+        padding: 8px;
+        border-bottom: none;
+
+        &:hover{
+            background-color:rgb(187, 236, 236);
+            cursor: pointer;
+            border-radius: 8px;
+        }
+    }
+}
+
+.currencyExchange{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+
+    .currencyExchange__item{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+input{
+    padding: 12px 24px;
+}
